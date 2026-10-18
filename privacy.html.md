@@ -1,0 +1,2 @@
+cette application est à usage strictement personnel, elle permet d'envoyer une notification TG en cas de réception de certain email.
+les données ne sont si partagées, ni vendues. cette application n'est pas destiné a la vente que ce soit dans un avenir proche ou non.
